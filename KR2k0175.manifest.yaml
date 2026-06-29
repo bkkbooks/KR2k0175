@@ -1,0 +1,37 @@
+canonical_identifier: bkk:krp/KR2k0175/v1
+canonical_location: https://kanripo.org/bkk/KR2k0175/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 鮑至南雍州記一卷
+  identifiers:
+    krp: KR2k0175
+  tags:
+    kr-categories: KR2k
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR2k0175.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 1, filename: KR2k0175_001.yaml, hash: 'sha256:745f69fb7284468973b995d20fbe45977f765dfced0364ec52c29b4d8fcfdaaf'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR2k0175_001.markers.yaml, hash: 'sha256:c7637ff83787958252620641f0dcfb94aefa68571830bc4aa1dfacd3ee859abf'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR2k0175_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 1585
+  label: 鮑至南雍州記
+  type: section
+  level: 1
+hash: sha256:458e52a9def968dc1f881e5658671e83c16630be13ad351c30deaa4ec09221b5
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
