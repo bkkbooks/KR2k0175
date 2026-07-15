@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR2k0175/v1
 canonical_location: https://kanripo.org/bkk/KR2k0175/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 鮑至南雍州記一卷
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR2k0175_001.yaml, hash: 'sha256:94f561d8036bfccef86cdc6122468137cb5bf8d423d310dc23254ea41a4f9a26'}
+  - {seq: 1, filename: KR2k0175_001.yaml, hash: 'sha256:1b979991e6a13d5348e473dab9b9a6ecf8fbfc2d73a5f96011e8b91eea5745d3'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR2k0175_001.markers.yaml, hash: 'sha256:8bb5c4091e665b158dcbfb0131ac291e38235faa88af221094114cf3fd357dc5'}
+  - {seq: 1, role: markers, filename: assets/KR2k0175_001.markers.yaml, hash: 'sha256:fe83b7377832b29719369836d26fd0fd0088ef28fb9a04c0f4420bfaf238116a'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,4 +31,7 @@ table_of_contents:
   label: 鮑至南雍州記
   type: section
   level: 1
-hash: sha256:982dc48715b905ac12b8dc7845c5a7bcb3e21d156b1752d0694a25fa20c48917
+hash: sha256:f31ecae494a626adc02da4161f171e291641e84c455a06037a2e7ff2ed303fe7
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
